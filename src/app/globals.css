@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f4f5f7;
+  --card: #ffffff;
+  --ink: #1c212b;
+  --muted: #5e6673;
+  --line: #e4e7ec;
+  --navy: #16325c;
+  --navy-soft: #21457a;
+  --yellow: #e6c84a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-navy: var(--navy);
+  --color-navy-soft: var(--navy-soft);
+  --color-yellow: var(--yellow);
+  --font-sans: var(--font-geist-sans);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: #efe3a4;
+}
